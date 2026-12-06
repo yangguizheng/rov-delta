@@ -1,0 +1,1935 @@
+{
+  "files": [
+    {
+      "date": "2025-09-02",
+      "file": "data/logs/2025-09-02-apnic-routinator.log",
+      "sha256": "01702e177b8d5159f0d3349e2e1d0b973662a8147282b66ae2933188653962b2",
+      "official_sidecar_sha256": "01702e177b8d5159f0d3349e2e1d0b973662a8147282b66ae2933188653962b2",
+      "match": true,
+      "matching_lines": 94,
+      "twnic_status": "success_recorded",
+      "twnic_types": [
+        "rrdp_completed"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 3822,
+      "paired_snapshot_transition": {
+        "old": "2025-09-02",
+        "new": "2025-09-03"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            457279,
+            18077
+          ],
+          "coverage_changed_prefixes": [
+            67977180,
+            746559
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            975497959956486261237295441638,
+            1109194275199700726309615964057
+          ],
+          "coverage_changed_prefixes": [
+            386051180544960612836339091504973,
+            17246376164414110675307245600742
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 19,
+              "VN": 8427,
+              "IV": 249,
+              "IN": 198,
+              "NV": 324,
+              "NI": 28
+            },
+            "blind": {
+              "VI": 10,
+              "VN": 348,
+              "IV": 142,
+              "IN": 188,
+              "NV": 42,
+              "NI": 26
+            },
+            "bounded_blind": {
+              "VI": 10,
+              "VN": 342,
+              "IV": 142,
+              "IN": 187,
+              "NV": 42,
+              "NI": 26
+            },
+            "day0": {
+              "VI": 28,
+              "VN": 8439,
+              "IV": 135,
+              "IN": 13,
+              "NV": 304,
+              "NI": 3
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 3,
+              "VN": 1126,
+              "IV": 57,
+              "IN": 2,
+              "NV": 111,
+              "NI": 7
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 6,
+              "IV": 50,
+              "IN": 2,
+              "NV": 16,
+              "NI": 6
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 6,
+              "IV": 50,
+              "IN": 2,
+              "NV": 16,
+              "NI": 6
+            },
+            "day0": {
+              "VI": 3,
+              "VN": 1150,
+              "IV": 12,
+              "IN": 0,
+              "NV": 100,
+              "NI": 1
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2025/09/02/routinator.log"
+    },
+    {
+      "date": "2025-09-03",
+      "file": "data/logs/2025-09-03-apnic-routinator.log",
+      "sha256": "d1a7da84dc00cc4c6955bae9155a96ff1cde6294486b273c794994b659683dfa",
+      "official_sidecar_sha256": "d1a7da84dc00cc4c6955bae9155a96ff1cde6294486b273c794994b659683dfa",
+      "match": true,
+      "matching_lines": 109,
+      "twnic_status": "collection_failure",
+      "twnic_types": [
+        "dns_failure",
+        "fallback",
+        "manifest_missing",
+        "no_current_copy",
+        "rsync_socket_failure"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 0,
+      "paired_snapshot_transition": {
+        "old": "2025-09-02",
+        "new": "2025-09-03"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            457279,
+            18077
+          ],
+          "coverage_changed_prefixes": [
+            67977180,
+            746559
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            975497959956486261237295441638,
+            1109194275199700726309615964057
+          ],
+          "coverage_changed_prefixes": [
+            386051180544960612836339091504973,
+            17246376164414110675307245600742
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 19,
+              "VN": 8427,
+              "IV": 249,
+              "IN": 198,
+              "NV": 324,
+              "NI": 28
+            },
+            "blind": {
+              "VI": 10,
+              "VN": 348,
+              "IV": 142,
+              "IN": 188,
+              "NV": 42,
+              "NI": 26
+            },
+            "bounded_blind": {
+              "VI": 10,
+              "VN": 342,
+              "IV": 142,
+              "IN": 187,
+              "NV": 42,
+              "NI": 26
+            },
+            "day0": {
+              "VI": 28,
+              "VN": 8439,
+              "IV": 135,
+              "IN": 13,
+              "NV": 304,
+              "NI": 3
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 3,
+              "VN": 1126,
+              "IV": 57,
+              "IN": 2,
+              "NV": 111,
+              "NI": 7
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 6,
+              "IV": 50,
+              "IN": 2,
+              "NV": 16,
+              "NI": 6
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 6,
+              "IV": 50,
+              "IN": 2,
+              "NV": 16,
+              "NI": 6
+            },
+            "day0": {
+              "VI": 3,
+              "VN": 1150,
+              "IV": 12,
+              "IN": 0,
+              "NV": 100,
+              "NI": 1
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2025/09/03/routinator.log"
+    },
+    {
+      "date": "2025-10-07",
+      "file": "data/logs/2025-10-07-apnic-routinator.log",
+      "sha256": "eb9ffed2ad411687d82aa5bedd7e8afbf58c53b2853cd9e6573210699fbf530f",
+      "official_sidecar_sha256": "eb9ffed2ad411687d82aa5bedd7e8afbf58c53b2853cd9e6573210699fbf530f",
+      "match": true,
+      "matching_lines": 88,
+      "twnic_status": "success_recorded",
+      "twnic_types": [
+        "rrdp_completed"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 3860,
+      "paired_snapshot_transition": {
+        "old": "2025-10-07",
+        "new": "2025-10-08"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            455391,
+            14411
+          ],
+          "coverage_changed_prefixes": [
+            68268096,
+            866399
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            1609323260070600961985647156420,
+            752669961737150436414735534835
+          ],
+          "coverage_changed_prefixes": [
+            386805627627652596777622926524237,
+            8936244258862648532813066796961
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 21,
+              "VN": 8415,
+              "IV": 93,
+              "IN": 193,
+              "NV": 436,
+              "NI": 43
+            },
+            "blind": {
+              "VI": 2,
+              "VN": 207,
+              "IV": 29,
+              "IN": 9,
+              "NV": 263,
+              "NI": 42
+            },
+            "bounded_blind": {
+              "VI": 2,
+              "VN": 202,
+              "IV": 29,
+              "IN": 9,
+              "NV": 263,
+              "NI": 42
+            },
+            "day0": {
+              "VI": 26,
+              "VN": 8393,
+              "IV": 113,
+              "IN": 186,
+              "NV": 220,
+              "NI": 5
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 0,
+              "VN": 1146,
+              "IV": 27,
+              "IN": 4,
+              "NV": 133,
+              "NI": 0
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 3,
+              "IV": 9,
+              "IN": 2,
+              "NV": 19,
+              "NI": 0
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 3,
+              "IV": 9,
+              "IN": 2,
+              "NV": 19,
+              "NI": 0
+            },
+            "day0": {
+              "VI": 0,
+              "VN": 1144,
+              "IV": 19,
+              "IN": 2,
+              "NV": 126,
+              "NI": 0
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2025/10/07/routinator.log"
+    },
+    {
+      "date": "2025-10-08",
+      "file": "data/logs/2025-10-08-apnic-routinator.log",
+      "sha256": "318359d8e1943fd4c644eb9f389367ecf6495371568624b47e41878e8ca9f015",
+      "official_sidecar_sha256": "318359d8e1943fd4c644eb9f389367ecf6495371568624b47e41878e8ca9f015",
+      "match": true,
+      "matching_lines": 97,
+      "twnic_status": "collection_failure",
+      "twnic_types": [
+        "dns_failure",
+        "fallback",
+        "manifest_missing",
+        "no_current_copy",
+        "rsync_socket_failure"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 0,
+      "paired_snapshot_transition": {
+        "old": "2025-10-07",
+        "new": "2025-10-08"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            455391,
+            14411
+          ],
+          "coverage_changed_prefixes": [
+            68268096,
+            866399
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            1609323260070600961985647156420,
+            752669961737150436414735534835
+          ],
+          "coverage_changed_prefixes": [
+            386805627627652596777622926524237,
+            8936244258862648532813066796961
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 21,
+              "VN": 8415,
+              "IV": 93,
+              "IN": 193,
+              "NV": 436,
+              "NI": 43
+            },
+            "blind": {
+              "VI": 2,
+              "VN": 207,
+              "IV": 29,
+              "IN": 9,
+              "NV": 263,
+              "NI": 42
+            },
+            "bounded_blind": {
+              "VI": 2,
+              "VN": 202,
+              "IV": 29,
+              "IN": 9,
+              "NV": 263,
+              "NI": 42
+            },
+            "day0": {
+              "VI": 26,
+              "VN": 8393,
+              "IV": 113,
+              "IN": 186,
+              "NV": 220,
+              "NI": 5
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 0,
+              "VN": 1146,
+              "IV": 27,
+              "IN": 4,
+              "NV": 133,
+              "NI": 0
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 3,
+              "IV": 9,
+              "IN": 2,
+              "NV": 19,
+              "NI": 0
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 3,
+              "IV": 9,
+              "IN": 2,
+              "NV": 19,
+              "NI": 0
+            },
+            "day0": {
+              "VI": 0,
+              "VN": 1144,
+              "IV": 19,
+              "IN": 2,
+              "NV": 126,
+              "NI": 0
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2025/10/08/routinator.log"
+    },
+    {
+      "date": "2025-11-04",
+      "file": "data/logs/2025-11-04-apnic-routinator.log",
+      "sha256": "45b4dad82019637dc2ae190fb7ff750261713d1ba2235a326e2ec1830a673ce6",
+      "official_sidecar_sha256": "45b4dad82019637dc2ae190fb7ff750261713d1ba2235a326e2ec1830a673ce6",
+      "match": true,
+      "matching_lines": 103,
+      "twnic_status": "collection_failure",
+      "twnic_types": [
+        "dns_failure",
+        "fallback",
+        "manifest_missing",
+        "no_current_copy",
+        "rsync_socket_failure"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 0,
+      "paired_snapshot_transition": {
+        "old": "2025-11-04",
+        "new": "2025-11-05"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            25311,
+            13073
+          ],
+          "coverage_changed_prefixes": [
+            259599,
+            765312
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            950740368022811280389466916943,
+            634074338832955314375523059619
+          ],
+          "coverage_changed_prefixes": [
+            8638988742669418540967032520641,
+            9274924827264580384254421106621
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 5,
+              "VN": 103,
+              "IV": 171,
+              "IN": 44,
+              "NV": 435,
+              "NI": 40
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 1,
+              "IV": 94,
+              "IN": 42,
+              "NV": 69,
+              "NI": 39
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 1,
+              "IV": 94,
+              "IN": 42,
+              "NV": 69,
+              "NI": 39
+            },
+            "day0": {
+              "VI": 64,
+              "VN": 115,
+              "IV": 88,
+              "IN": 10,
+              "NV": 375,
+              "NI": 2
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 3,
+              "VN": 40,
+              "IV": 15,
+              "IN": 3,
+              "NV": 189,
+              "NI": 0
+            },
+            "blind": {
+              "VI": 3,
+              "VN": 1,
+              "IV": 5,
+              "IN": 3,
+              "NV": 18,
+              "NI": 0
+            },
+            "bounded_blind": {
+              "VI": 3,
+              "VN": 1,
+              "IV": 5,
+              "IN": 3,
+              "NV": 18,
+              "NI": 0
+            },
+            "day0": {
+              "VI": 0,
+              "VN": 44,
+              "IV": 19,
+              "IN": 1,
+              "NV": 173,
+              "NI": 0
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2025/11/04/routinator.log"
+    },
+    {
+      "date": "2025-11-05",
+      "file": "data/logs/2025-11-05-apnic-routinator.log",
+      "sha256": "ff85a9636bc44f0c8ba5a2458c8760c50ebd42571af4aa22ab365c526addf2bc",
+      "official_sidecar_sha256": "ff85a9636bc44f0c8ba5a2458c8760c50ebd42571af4aa22ab365c526addf2bc",
+      "match": true,
+      "matching_lines": 106,
+      "twnic_status": "collection_failure",
+      "twnic_types": [
+        "dns_failure",
+        "fallback",
+        "manifest_missing",
+        "no_current_copy",
+        "rsync_socket_failure"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 0,
+      "paired_snapshot_transition": {
+        "old": "2025-11-04",
+        "new": "2025-11-05"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            25311,
+            13073
+          ],
+          "coverage_changed_prefixes": [
+            259599,
+            765312
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            950740368022811280389466916943,
+            634074338832955314375523059619
+          ],
+          "coverage_changed_prefixes": [
+            8638988742669418540967032520641,
+            9274924827264580384254421106621
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 5,
+              "VN": 103,
+              "IV": 171,
+              "IN": 44,
+              "NV": 435,
+              "NI": 40
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 1,
+              "IV": 94,
+              "IN": 42,
+              "NV": 69,
+              "NI": 39
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 1,
+              "IV": 94,
+              "IN": 42,
+              "NV": 69,
+              "NI": 39
+            },
+            "day0": {
+              "VI": 64,
+              "VN": 115,
+              "IV": 88,
+              "IN": 10,
+              "NV": 375,
+              "NI": 2
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 3,
+              "VN": 40,
+              "IV": 15,
+              "IN": 3,
+              "NV": 189,
+              "NI": 0
+            },
+            "blind": {
+              "VI": 3,
+              "VN": 1,
+              "IV": 5,
+              "IN": 3,
+              "NV": 18,
+              "NI": 0
+            },
+            "bounded_blind": {
+              "VI": 3,
+              "VN": 1,
+              "IV": 5,
+              "IN": 3,
+              "NV": 18,
+              "NI": 0
+            },
+            "day0": {
+              "VI": 0,
+              "VN": 44,
+              "IV": 19,
+              "IN": 1,
+              "NV": 173,
+              "NI": 0
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2025/11/05/routinator.log"
+    },
+    {
+      "date": "2025-12-02",
+      "file": "data/logs/2025-12-02-apnic-routinator.log",
+      "sha256": "974017f59fe3bdd8e2394a7197727f6ba15cac871a7abcbbe33883dcde16306d",
+      "official_sidecar_sha256": "974017f59fe3bdd8e2394a7197727f6ba15cac871a7abcbbe33883dcde16306d",
+      "match": true,
+      "matching_lines": 104,
+      "twnic_status": "collection_failure",
+      "twnic_types": [
+        "dns_failure",
+        "fallback",
+        "http_404",
+        "manifest_missing",
+        "no_current_copy",
+        "rsync_socket_failure"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 0,
+      "paired_snapshot_transition": {
+        "old": "2025-12-02",
+        "new": "2025-12-03"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            40964,
+            41126
+          ],
+          "coverage_changed_prefixes": [
+            354329,
+            8184882
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            3169128918422212733000109672674,
+            633825300114114700756942396887
+          ],
+          "coverage_changed_prefixes": [
+            13318837304463217246588616310784,
+            66111191643160371126547771293551
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 49,
+              "VN": 387,
+              "IV": 224,
+              "IN": 31,
+              "NV": 3566,
+              "NI": 134
+            },
+            "blind": {
+              "VI": 19,
+              "VN": 6,
+              "IV": 40,
+              "IN": 20,
+              "NV": 111,
+              "NI": 80
+            },
+            "bounded_blind": {
+              "VI": 19,
+              "VN": 6,
+              "IV": 40,
+              "IN": 20,
+              "NV": 111,
+              "NI": 80
+            },
+            "day0": {
+              "VI": 37,
+              "VN": 389,
+              "IV": 207,
+              "IN": 13,
+              "NV": 3513,
+              "NI": 63
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 8,
+              "VN": 83,
+              "IV": 68,
+              "IN": 2,
+              "NV": 151,
+              "NI": 4
+            },
+            "blind": {
+              "VI": 1,
+              "VN": 1,
+              "IV": 2,
+              "IN": 1,
+              "NV": 16,
+              "NI": 3
+            },
+            "bounded_blind": {
+              "VI": 1,
+              "VN": 1,
+              "IV": 2,
+              "IN": 1,
+              "NV": 16,
+              "NI": 3
+            },
+            "day0": {
+              "VI": 9,
+              "VN": 113,
+              "IV": 66,
+              "IN": 20,
+              "NV": 141,
+              "NI": 1
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2025/12/02/routinator.log"
+    },
+    {
+      "date": "2025-12-03",
+      "file": "data/logs/2025-12-03-apnic-routinator.log",
+      "sha256": "f6815a1ed226c098e608b6c24f3a5e6f800be6102e5948854a1e3c7bc72a767c",
+      "official_sidecar_sha256": "f6815a1ed226c098e608b6c24f3a5e6f800be6102e5948854a1e3c7bc72a767c",
+      "match": true,
+      "matching_lines": 109,
+      "twnic_status": "collection_failure",
+      "twnic_types": [
+        "dns_failure",
+        "fallback",
+        "manifest_missing",
+        "no_current_copy",
+        "rsync_socket_failure"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 0,
+      "paired_snapshot_transition": {
+        "old": "2025-12-02",
+        "new": "2025-12-03"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            40964,
+            41126
+          ],
+          "coverage_changed_prefixes": [
+            354329,
+            8184882
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            3169128918422212733000109672674,
+            633825300114114700756942396887
+          ],
+          "coverage_changed_prefixes": [
+            13318837304463217246588616310784,
+            66111191643160371126547771293551
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 49,
+              "VN": 387,
+              "IV": 224,
+              "IN": 31,
+              "NV": 3566,
+              "NI": 134
+            },
+            "blind": {
+              "VI": 19,
+              "VN": 6,
+              "IV": 40,
+              "IN": 20,
+              "NV": 111,
+              "NI": 80
+            },
+            "bounded_blind": {
+              "VI": 19,
+              "VN": 6,
+              "IV": 40,
+              "IN": 20,
+              "NV": 111,
+              "NI": 80
+            },
+            "day0": {
+              "VI": 37,
+              "VN": 389,
+              "IV": 207,
+              "IN": 13,
+              "NV": 3513,
+              "NI": 63
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 8,
+              "VN": 83,
+              "IV": 68,
+              "IN": 2,
+              "NV": 151,
+              "NI": 4
+            },
+            "blind": {
+              "VI": 1,
+              "VN": 1,
+              "IV": 2,
+              "IN": 1,
+              "NV": 16,
+              "NI": 3
+            },
+            "bounded_blind": {
+              "VI": 1,
+              "VN": 1,
+              "IV": 2,
+              "IN": 1,
+              "NV": 16,
+              "NI": 3
+            },
+            "day0": {
+              "VI": 9,
+              "VN": 113,
+              "IV": 66,
+              "IN": 20,
+              "NV": 141,
+              "NI": 1
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2025/12/03/routinator.log"
+    },
+    {
+      "date": "2026-03-03",
+      "file": "data/logs/2026-03-03-apnic-routinator.log",
+      "sha256": "e1716920e21ed53475c2d58d91db235a7585147c7e5ba47ae08bf331397c1ad3",
+      "official_sidecar_sha256": "e1716920e21ed53475c2d58d91db235a7585147c7e5ba47ae08bf331397c1ad3",
+      "match": true,
+      "matching_lines": 78,
+      "twnic_status": "success_recorded",
+      "twnic_types": [
+        "rrdp_completed"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 4363,
+      "paired_snapshot_transition": {
+        "old": "2026-03-03",
+        "new": "2026-03-04"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            25362,
+            39035
+          ],
+          "coverage_changed_prefixes": [
+            294145,
+            1267269
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            1584565668136925981129230131998,
+            1267689285854457069630298673523
+          ],
+          "coverage_changed_prefixes": [
+            2247061853284169132564264517631,
+            7863179940744844102166139371457
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 18,
+              "VN": 335,
+              "IV": 168,
+              "IN": 50,
+              "NV": 327,
+              "NI": 19
+            },
+            "blind": {
+              "VI": 16,
+              "VN": 18,
+              "IV": 82,
+              "IN": 40,
+              "NV": 46,
+              "NI": 17
+            },
+            "bounded_blind": {
+              "VI": 16,
+              "VN": 18,
+              "IV": 82,
+              "IN": 40,
+              "NV": 46,
+              "NI": 17
+            },
+            "day0": {
+              "VI": 9,
+              "VN": 335,
+              "IV": 133,
+              "IN": 14,
+              "NV": 292,
+              "NI": 2
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 0,
+              "VN": 33,
+              "IV": 86,
+              "IN": 3,
+              "NV": 112,
+              "NI": 10
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 0,
+              "IV": 38,
+              "IN": 3,
+              "NV": 21,
+              "NI": 2
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 0,
+              "IV": 38,
+              "IN": 3,
+              "NV": 21,
+              "NI": 2
+            },
+            "day0": {
+              "VI": 1,
+              "VN": 34,
+              "IV": 50,
+              "IN": 1,
+              "NV": 96,
+              "NI": 9
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/03/03/routinator.log"
+    },
+    {
+      "date": "2026-03-04",
+      "file": "data/logs/2026-03-04-apnic-routinator.log",
+      "sha256": "aa89cdd573fd108ade4556b2bae598480672ba0f559ca01a6471de0139243b5e",
+      "official_sidecar_sha256": "aa89cdd573fd108ade4556b2bae598480672ba0f559ca01a6471de0139243b5e",
+      "match": true,
+      "matching_lines": 80,
+      "twnic_status": "success_recorded",
+      "twnic_types": [
+        "rrdp_completed"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 4362,
+      "paired_snapshot_transition": {
+        "old": "2026-03-03",
+        "new": "2026-03-04"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            25362,
+            39035
+          ],
+          "coverage_changed_prefixes": [
+            294145,
+            1267269
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            1584565668136925981129230131998,
+            1267689285854457069630298673523
+          ],
+          "coverage_changed_prefixes": [
+            2247061853284169132564264517631,
+            7863179940744844102166139371457
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 18,
+              "VN": 335,
+              "IV": 168,
+              "IN": 50,
+              "NV": 327,
+              "NI": 19
+            },
+            "blind": {
+              "VI": 16,
+              "VN": 18,
+              "IV": 82,
+              "IN": 40,
+              "NV": 46,
+              "NI": 17
+            },
+            "bounded_blind": {
+              "VI": 16,
+              "VN": 18,
+              "IV": 82,
+              "IN": 40,
+              "NV": 46,
+              "NI": 17
+            },
+            "day0": {
+              "VI": 9,
+              "VN": 335,
+              "IV": 133,
+              "IN": 14,
+              "NV": 292,
+              "NI": 2
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 0,
+              "VN": 33,
+              "IV": 86,
+              "IN": 3,
+              "NV": 112,
+              "NI": 10
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 0,
+              "IV": 38,
+              "IN": 3,
+              "NV": 21,
+              "NI": 2
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 0,
+              "IV": 38,
+              "IN": 3,
+              "NV": 21,
+              "NI": 2
+            },
+            "day0": {
+              "VI": 1,
+              "VN": 34,
+              "IV": 50,
+              "IN": 1,
+              "NV": 96,
+              "NI": 9
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/03/04/routinator.log"
+    },
+    {
+      "date": "2026-04-07",
+      "file": "data/logs/2026-04-07-apnic-routinator.log",
+      "sha256": "07d86a42256fdafff0ee98059ff57c485f45c4ba2cc1e757e64f81b22d3d6aa6",
+      "official_sidecar_sha256": "07d86a42256fdafff0ee98059ff57c485f45c4ba2cc1e757e64f81b22d3d6aa6",
+      "match": true,
+      "matching_lines": 81,
+      "twnic_status": "success_recorded",
+      "twnic_types": [
+        "rrdp_completed"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 4368,
+      "paired_snapshot_transition": {
+        "old": "2026-04-07",
+        "new": "2026-04-08"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            25923,
+            41928
+          ],
+          "coverage_changed_prefixes": [
+            839275,
+            1909401
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            633825300114114700748352782616,
+            1425487955237115386548131338695
+          ],
+          "coverage_changed_prefixes": [
+            1656992413990038414985875423209,
+            10828948193531655862061291798449
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 8,
+              "VN": 68,
+              "IV": 178,
+              "IN": 35,
+              "NV": 890,
+              "NI": 33
+            },
+            "blind": {
+              "VI": 2,
+              "VN": 11,
+              "IV": 70,
+              "IN": 34,
+              "NV": 81,
+              "NI": 23
+            },
+            "bounded_blind": {
+              "VI": 2,
+              "VN": 11,
+              "IV": 70,
+              "IN": 34,
+              "NV": 81,
+              "NI": 23
+            },
+            "day0": {
+              "VI": 23,
+              "VN": 79,
+              "IV": 244,
+              "IN": 4,
+              "NV": 852,
+              "NI": 19
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 1,
+              "VN": 23,
+              "IV": 10,
+              "IN": 0,
+              "NV": 171,
+              "NI": 0
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 0,
+              "IV": 5,
+              "IN": 0,
+              "NV": 15,
+              "NI": 0
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 0,
+              "IV": 5,
+              "IN": 0,
+              "NV": 15,
+              "NI": 0
+            },
+            "day0": {
+              "VI": 5,
+              "VN": 23,
+              "IV": 6,
+              "IN": 0,
+              "NV": 159,
+              "NI": 1
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/04/07/routinator.log"
+    },
+    {
+      "date": "2026-04-08",
+      "file": "data/logs/2026-04-08-apnic-routinator.log",
+      "sha256": "f4858434d38bb67fb16cada95b8ad928bb89050f24b621376d38628c529d7934",
+      "official_sidecar_sha256": "f4858434d38bb67fb16cada95b8ad928bb89050f24b621376d38628c529d7934",
+      "match": true,
+      "matching_lines": 77,
+      "twnic_status": "success_recorded",
+      "twnic_types": [
+        "rrdp_completed"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 4367,
+      "paired_snapshot_transition": {
+        "old": "2026-04-07",
+        "new": "2026-04-08"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            25923,
+            41928
+          ],
+          "coverage_changed_prefixes": [
+            839275,
+            1909401
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            633825300114114700748352782616,
+            1425487955237115386548131338695
+          ],
+          "coverage_changed_prefixes": [
+            1656992413990038414985875423209,
+            10828948193531655862061291798449
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 8,
+              "VN": 68,
+              "IV": 178,
+              "IN": 35,
+              "NV": 890,
+              "NI": 33
+            },
+            "blind": {
+              "VI": 2,
+              "VN": 11,
+              "IV": 70,
+              "IN": 34,
+              "NV": 81,
+              "NI": 23
+            },
+            "bounded_blind": {
+              "VI": 2,
+              "VN": 11,
+              "IV": 70,
+              "IN": 34,
+              "NV": 81,
+              "NI": 23
+            },
+            "day0": {
+              "VI": 23,
+              "VN": 79,
+              "IV": 244,
+              "IN": 4,
+              "NV": 852,
+              "NI": 19
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 1,
+              "VN": 23,
+              "IV": 10,
+              "IN": 0,
+              "NV": 171,
+              "NI": 0
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 0,
+              "IV": 5,
+              "IN": 0,
+              "NV": 15,
+              "NI": 0
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 0,
+              "IV": 5,
+              "IN": 0,
+              "NV": 15,
+              "NI": 0
+            },
+            "day0": {
+              "VI": 5,
+              "VN": 23,
+              "IV": 6,
+              "IN": 0,
+              "NV": 159,
+              "NI": 1
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/04/08/routinator.log"
+    },
+    {
+      "date": "2026-06-02",
+      "file": "data/logs/2026-06-02-apnic-routinator.log",
+      "sha256": "7aeddf428fa6a62a581cd683cdbb8d0f10567029394c88d464e92b686a5f0b26",
+      "official_sidecar_sha256": "7aeddf428fa6a62a581cd683cdbb8d0f10567029394c88d464e92b686a5f0b26",
+      "match": true,
+      "matching_lines": 82,
+      "twnic_status": "success_recorded",
+      "twnic_types": [
+        "rrdp_completed"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 4387,
+      "paired_snapshot_transition": {
+        "old": "2026-06-02",
+        "new": "2026-06-03"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            7239,
+            24880
+          ],
+          "coverage_changed_prefixes": [
+            363134,
+            16325602
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            159544358266181841444324115539,
+            475446346338041361845627817000
+          ],
+          "coverage_changed_prefixes": [
+            1757118068222161232493390331879,
+            10379387368097581537133905051077
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 9,
+              "VN": 86,
+              "IV": 306,
+              "IN": 13,
+              "NV": 3108,
+              "NI": 35
+            },
+            "blind": {
+              "VI": 2,
+              "VN": 6,
+              "IV": 83,
+              "IN": 13,
+              "NV": 184,
+              "NI": 11
+            },
+            "bounded_blind": {
+              "VI": 2,
+              "VN": 6,
+              "IV": 83,
+              "IN": 13,
+              "NV": 184,
+              "NI": 11
+            },
+            "day0": {
+              "VI": 27,
+              "VN": 97,
+              "IV": 370,
+              "IN": 0,
+              "NV": 3090,
+              "NI": 30
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 2,
+              "VN": 24,
+              "IV": 35,
+              "IN": 2,
+              "NV": 617,
+              "NI": 2
+            },
+            "blind": {
+              "VI": 1,
+              "VN": 1,
+              "IV": 5,
+              "IN": 1,
+              "NV": 14,
+              "NI": 1
+            },
+            "bounded_blind": {
+              "VI": 1,
+              "VN": 1,
+              "IV": 5,
+              "IN": 1,
+              "NV": 14,
+              "NI": 1
+            },
+            "day0": {
+              "VI": 2,
+              "VN": 23,
+              "IV": 44,
+              "IN": 1,
+              "NV": 607,
+              "NI": 1
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/06/02/routinator.log"
+    },
+    {
+      "date": "2026-06-03",
+      "file": "data/logs/2026-06-03-apnic-routinator.log",
+      "sha256": "a4f11f7df5cfe435e931f9ac8e3d70a33bd560d057129848cc654c2c4a328460",
+      "official_sidecar_sha256": "a4f11f7df5cfe435e931f9ac8e3d70a33bd560d057129848cc654c2c4a328460",
+      "match": true,
+      "matching_lines": 76,
+      "twnic_status": "success_recorded",
+      "twnic_types": [
+        "rrdp_completed"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 4387,
+      "paired_snapshot_transition": {
+        "old": "2026-06-02",
+        "new": "2026-06-03"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            7239,
+            24880
+          ],
+          "coverage_changed_prefixes": [
+            363134,
+            16325602
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            159544358266181841444324115539,
+            475446346338041361845627817000
+          ],
+          "coverage_changed_prefixes": [
+            1757118068222161232493390331879,
+            10379387368097581537133905051077
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 9,
+              "VN": 86,
+              "IV": 306,
+              "IN": 13,
+              "NV": 3108,
+              "NI": 35
+            },
+            "blind": {
+              "VI": 2,
+              "VN": 6,
+              "IV": 83,
+              "IN": 13,
+              "NV": 184,
+              "NI": 11
+            },
+            "bounded_blind": {
+              "VI": 2,
+              "VN": 6,
+              "IV": 83,
+              "IN": 13,
+              "NV": 184,
+              "NI": 11
+            },
+            "day0": {
+              "VI": 27,
+              "VN": 97,
+              "IV": 370,
+              "IN": 0,
+              "NV": 3090,
+              "NI": 30
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 2,
+              "VN": 24,
+              "IV": 35,
+              "IN": 2,
+              "NV": 617,
+              "NI": 2
+            },
+            "blind": {
+              "VI": 1,
+              "VN": 1,
+              "IV": 5,
+              "IN": 1,
+              "NV": 14,
+              "NI": 1
+            },
+            "bounded_blind": {
+              "VI": 1,
+              "VN": 1,
+              "IV": 5,
+              "IN": 1,
+              "NV": 14,
+              "NI": 1
+            },
+            "day0": {
+              "VI": 2,
+              "VN": 23,
+              "IV": 44,
+              "IN": 1,
+              "NV": 607,
+              "NI": 1
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/06/03/routinator.log"
+    },
+    {
+      "date": "2026-09-01",
+      "file": "data/logs/2026-09-01-apnic-routinator.log",
+      "sha256": "ae34d54a7a7095fe01696e3c48126c889770c32b13acaf6c44bf93b4c0343fc5",
+      "official_sidecar_sha256": "ae34d54a7a7095fe01696e3c48126c889770c32b13acaf6c44bf93b4c0343fc5",
+      "match": true,
+      "matching_lines": 79,
+      "twnic_status": "success_recorded",
+      "twnic_types": [
+        "rrdp_completed"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 4553,
+      "paired_snapshot_transition": {
+        "old": "2026-09-01",
+        "new": "2026-09-02"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            10353,
+            27136
+          ],
+          "coverage_changed_prefixes": [
+            183692,
+            907033
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            475446346338041361828446077837,
+            1030004798311664056866848271657
+          ],
+          "coverage_changed_prefixes": [
+            6340569303011528636982253060070,
+            10955960357955114544266852958019
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 14,
+              "VN": 153,
+              "IV": 767,
+              "IN": 51,
+              "NV": 597,
+              "NI": 33
+            },
+            "blind": {
+              "VI": 8,
+              "VN": 5,
+              "IV": 139,
+              "IN": 45,
+              "NV": 69,
+              "NI": 23
+            },
+            "bounded_blind": {
+              "VI": 8,
+              "VN": 5,
+              "IV": 139,
+              "IN": 45,
+              "NV": 69,
+              "NI": 23
+            },
+            "day0": {
+              "VI": 20,
+              "VN": 178,
+              "IV": 754,
+              "IN": 7,
+              "NV": 636,
+              "NI": 10
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 0,
+              "VN": 59,
+              "IV": 192,
+              "IN": 8,
+              "NV": 250,
+              "NI": 0
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 1,
+              "IV": 8,
+              "IN": 8,
+              "NV": 14,
+              "NI": 0
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 1,
+              "IV": 8,
+              "IN": 8,
+              "NV": 14,
+              "NI": 0
+            },
+            "day0": {
+              "VI": 0,
+              "VN": 59,
+              "IV": 201,
+              "IN": 6,
+              "NV": 236,
+              "NI": 0
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/09/01/routinator.log"
+    },
+    {
+      "date": "2026-09-02",
+      "file": "data/logs/2026-09-02-apnic-routinator.log",
+      "sha256": "2299b78eb71f03ba07655ae37e62d7fa42a10c30e18fa4d02a5a75039f11b343",
+      "official_sidecar_sha256": "2299b78eb71f03ba07655ae37e62d7fa42a10c30e18fa4d02a5a75039f11b343",
+      "match": true,
+      "matching_lines": 88,
+      "twnic_status": "success_recorded",
+      "twnic_types": [
+        "rrdp_completed"
+      ],
+      "clock": "date from archive filename; log lines contain no per-event timestamps",
+      "snapshot_twnic_raw_vrp_rows": 4554,
+      "paired_snapshot_transition": {
+        "old": "2026-09-01",
+        "new": "2026-09-02"
+      },
+      "paired_semantic_results": [
+        {
+          "width": 32,
+          "authorization_changed_prefix_origin_pairs": [
+            10353,
+            27136
+          ],
+          "coverage_changed_prefixes": [
+            183692,
+            907033
+          ]
+        },
+        {
+          "width": 128,
+          "authorization_changed_prefix_origin_pairs": [
+            475446346338041361828446077837,
+            1030004798311664056866848271657
+          ],
+          "coverage_changed_prefixes": [
+            6340569303011528636982253060070,
+            10955960357955114544266852958019
+          ]
+        }
+      ],
+      "paired_strict_panel_results": [
+        {
+          "width": 32,
+          "summary": {
+            "day30": {
+              "VI": 14,
+              "VN": 153,
+              "IV": 767,
+              "IN": 51,
+              "NV": 597,
+              "NI": 33
+            },
+            "blind": {
+              "VI": 8,
+              "VN": 5,
+              "IV": 139,
+              "IN": 45,
+              "NV": 69,
+              "NI": 23
+            },
+            "bounded_blind": {
+              "VI": 8,
+              "VN": 5,
+              "IV": 139,
+              "IN": 45,
+              "NV": 69,
+              "NI": 23
+            },
+            "day0": {
+              "VI": 20,
+              "VN": 178,
+              "IV": 754,
+              "IN": 7,
+              "NV": 636,
+              "NI": 10
+            }
+          }
+        },
+        {
+          "width": 128,
+          "summary": {
+            "day30": {
+              "VI": 0,
+              "VN": 59,
+              "IV": 192,
+              "IN": 8,
+              "NV": 250,
+              "NI": 0
+            },
+            "blind": {
+              "VI": 0,
+              "VN": 1,
+              "IV": 8,
+              "IN": 8,
+              "NV": 14,
+              "NI": 0
+            },
+            "bounded_blind": {
+              "VI": 0,
+              "VN": 1,
+              "IV": 8,
+              "IN": 8,
+              "NV": 14,
+              "NI": 0
+            },
+            "day0": {
+              "VI": 0,
+              "VN": 59,
+              "IV": 201,
+              "IN": 6,
+              "NV": 236,
+              "NI": 0
+            }
+          }
+        }
+      ],
+      "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/09/02/routinator.log"
+    }
+  ],
+  "all_16_match": true,
+  "provenance": "SHA-256 matches the official archive sidecars; integrity checks do not authenticate publisher intent."
+}

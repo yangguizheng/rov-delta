@@ -1,0 +1,463 @@
+{
+  "ris_spatial_blind_spots": {
+    "source": "results/ris_panel_projection.jsonl",
+    "collectors": {
+      "reference": "RRC03 (Amsterdam)",
+      "second": "RRC12 (Frankfurt)"
+    },
+    "cases": [
+      {
+        "date": "2025-09-03",
+        "family": "ipv4",
+        "width": 32,
+        "both_total": 1046285,
+        "both_changed": 9195,
+        "both_transitions": {
+          "VN": 8723,
+          "NV": 302,
+          "VI": 29,
+          "IV": 133,
+          "IN": 5,
+          "NI": 3
+        },
+        "only_rrc03_total": 4741,
+        "only_rrc03_changed": 137,
+        "only_rrc03_bounded_changed": 137,
+        "only_rrc03_transitions": {
+          "VN": 127,
+          "IN": 7,
+          "VI": 2,
+          "NV": 1
+        },
+        "only_rrc12_total": 11571,
+        "only_rrc12_changed": 20,
+        "only_rrc12_bounded_changed": 1,
+        "only_rrc12_transitions": {
+          "VN": 6,
+          "IN": 14
+        },
+        "collector_unique_changed": 157,
+        "collector_unique_share_pct": 1.6787852865697177
+      },
+      {
+        "date": "2025-09-03",
+        "family": "ipv6",
+        "width": 128,
+        "both_total": 238177,
+        "both_changed": 1277,
+        "both_transitions": {
+          "IV": 14,
+          "VN": 1157,
+          "NV": 102,
+          "NI": 1,
+          "VI": 3
+        },
+        "only_rrc03_total": 2292,
+        "only_rrc03_changed": 2,
+        "only_rrc03_bounded_changed": 2,
+        "only_rrc03_transitions": {
+          "NI": 2
+        },
+        "only_rrc12_total": 497,
+        "only_rrc12_changed": 13,
+        "only_rrc12_bounded_changed": 1,
+        "only_rrc12_transitions": {
+          "VN": 12,
+          "IN": 1
+        },
+        "collector_unique_changed": 15,
+        "collector_unique_share_pct": 1.1609907120743035
+      },
+      {
+        "date": "2026-09-02",
+        "family": "ipv4",
+        "width": 32,
+        "both_total": 1121032,
+        "both_changed": 1610,
+        "both_transitions": {
+          "IV": 747,
+          "NV": 646,
+          "VN": 185,
+          "NI": 4,
+          "VI": 24,
+          "IN": 4
+        },
+        "only_rrc03_total": 8737,
+        "only_rrc03_changed": 8,
+        "only_rrc03_bounded_changed": 8,
+        "only_rrc03_transitions": {
+          "NI": 4,
+          "VI": 4
+        },
+        "only_rrc12_total": 14628,
+        "only_rrc12_changed": 13,
+        "only_rrc12_bounded_changed": 13,
+        "only_rrc12_transitions": {
+          "NV": 13
+        },
+        "collector_unique_changed": 21,
+        "collector_unique_share_pct": 1.2875536480686696
+      },
+      {
+        "date": "2026-09-02",
+        "family": "ipv6",
+        "width": 128,
+        "both_total": 262695,
+        "both_changed": 487,
+        "both_transitions": {
+          "VN": 59,
+          "NV": 221,
+          "IV": 201,
+          "IN": 6
+        },
+        "only_rrc03_total": 4392,
+        "only_rrc03_changed": 2,
+        "only_rrc03_bounded_changed": 2,
+        "only_rrc03_transitions": {
+          "NI": 2
+        },
+        "only_rrc12_total": 566,
+        "only_rrc12_changed": 0,
+        "only_rrc12_bounded_changed": 0,
+        "only_rrc12_transitions": {},
+        "collector_unique_changed": 2,
+        "collector_unique_share_pct": 0.408997955010225
+      }
+    ],
+    "totals": {
+      "both_changed": 12569,
+      "only_rrc03_changed": 149,
+      "only_rrc12_changed": 46,
+      "only_rrc03_bounded_changed": 149,
+      "only_rrc12_bounded_changed": 15,
+      "only_rrc03_vi": 6,
+      "only_rrc12_vi": 0,
+      "total_collector_unique_changed": 195,
+      "total_union_changed": 12764,
+      "collector_unique_share_pct": 1.5277342525853963
+    }
+  },
+  "witness_compactness": {
+    "date_snapshot_sizes": {
+      "2025-09-02": {
+        "xz_bytes": 11449060,
+        "raw_csv_bytes": 151693409
+      },
+      "2025-09-03": {
+        "xz_bytes": 11321708,
+        "raw_csv_bytes": 151048330
+      },
+      "2025-10-07": {
+        "xz_bytes": 12330204,
+        "raw_csv_bytes": 159532528
+      },
+      "2025-10-08": {
+        "xz_bytes": 12213152,
+        "raw_csv_bytes": 159080387
+      },
+      "2025-11-04": {
+        "xz_bytes": 11993836,
+        "raw_csv_bytes": 157416127
+      },
+      "2025-11-05": {
+        "xz_bytes": 12002688,
+        "raw_csv_bytes": 157532134
+      },
+      "2025-12-02": {
+        "xz_bytes": 12138824,
+        "raw_csv_bytes": 159258876
+      },
+      "2025-12-03": {
+        "xz_bytes": 12148908,
+        "raw_csv_bytes": 159618788
+      },
+      "2026-03-03": {
+        "xz_bytes": 12527536,
+        "raw_csv_bytes": 165336103
+      },
+      "2026-03-04": {
+        "xz_bytes": 12541788,
+        "raw_csv_bytes": 165426344
+      },
+      "2026-04-07": {
+        "xz_bytes": 12770384,
+        "raw_csv_bytes": 170056981
+      },
+      "2026-04-08": {
+        "xz_bytes": 12793196,
+        "raw_csv_bytes": 170352387
+      },
+      "2026-06-02": {
+        "xz_bytes": 13376036,
+        "raw_csv_bytes": 185425535
+      },
+      "2026-06-03": {
+        "xz_bytes": 13405564,
+        "raw_csv_bytes": 186064153
+      },
+      "2026-09-01": {
+        "xz_bytes": 14103956,
+        "raw_csv_bytes": 197758819
+      },
+      "2026-09-02": {
+        "xz_bytes": 14114728,
+        "raw_csv_bytes": 198049876
+      }
+    },
+    "cases": [
+      {
+        "left": "2025-09-02",
+        "right": "2025-09-03",
+        "width": 32,
+        "family": "ipv4",
+        "wire_bytes": 183399,
+        "wire_kib": 179.1005859375,
+        "pair_raw_csv_bytes": 302741739,
+        "pair_raw_csv_mib": 288.71702098846436,
+        "pair_xz_bytes": 22770768,
+        "pair_xz_mib": 21.715896606445312,
+        "ratio_vs_pair_raw": 1650.727315852322,
+        "ratio_vs_pair_xz": 124.15971733760817
+      },
+      {
+        "left": "2025-09-02",
+        "right": "2025-09-03",
+        "width": 128,
+        "family": "ipv6",
+        "wire_bytes": 241188,
+        "wire_kib": 235.53515625,
+        "pair_raw_csv_bytes": 302741739,
+        "pair_raw_csv_mib": 288.71702098846436,
+        "pair_xz_bytes": 22770768,
+        "pair_xz_mib": 21.715896606445312,
+        "ratio_vs_pair_raw": 1255.2106199313398,
+        "ratio_vs_pair_xz": 94.41086621224936
+      },
+      {
+        "left": "2025-10-07",
+        "right": "2025-10-08",
+        "width": 32,
+        "family": "ipv4",
+        "wire_bytes": 178218,
+        "wire_kib": 174.041015625,
+        "pair_raw_csv_bytes": 318612915,
+        "pair_raw_csv_mib": 303.85295391082764,
+        "pair_xz_bytes": 24543356,
+        "pair_xz_mib": 23.406368255615234,
+        "ratio_vs_pair_raw": 1787.7706797293204,
+        "ratio_vs_pair_xz": 137.7153598401957
+      },
+      {
+        "left": "2025-10-07",
+        "right": "2025-10-08",
+        "width": 128,
+        "family": "ipv6",
+        "wire_bytes": 266239,
+        "wire_kib": 259.9990234375,
+        "pair_raw_csv_bytes": 318612915,
+        "pair_raw_csv_mib": 303.85295391082764,
+        "pair_xz_bytes": 24543356,
+        "pair_xz_mib": 23.406368255615234,
+        "ratio_vs_pair_raw": 1196.717667208786,
+        "ratio_vs_pair_xz": 92.18542737915932
+      },
+      {
+        "left": "2025-11-04",
+        "right": "2025-11-05",
+        "width": 32,
+        "family": "ipv4",
+        "wire_bytes": 36794,
+        "wire_kib": 35.931640625,
+        "pair_raw_csv_bytes": 314948261,
+        "pair_raw_csv_mib": 300.3580675125122,
+        "pair_xz_bytes": 23996524,
+        "pair_xz_mib": 22.884868621826172,
+        "ratio_vs_pair_raw": 8559.77227265315,
+        "ratio_vs_pair_xz": 652.1857911616024
+      },
+      {
+        "left": "2025-11-04",
+        "right": "2025-11-05",
+        "width": 128,
+        "family": "ipv6",
+        "wire_bytes": 392028,
+        "wire_kib": 382.83984375,
+        "pair_raw_csv_bytes": 314948261,
+        "pair_raw_csv_mib": 300.3580675125122,
+        "pair_xz_bytes": 23996524,
+        "pair_xz_mib": 22.884868621826172,
+        "ratio_vs_pair_raw": 803.3820568938953,
+        "ratio_vs_pair_xz": 61.21125021682125
+      },
+      {
+        "left": "2025-12-02",
+        "right": "2025-12-03",
+        "width": 32,
+        "family": "ipv4",
+        "wire_bytes": 66747,
+        "wire_kib": 65.1826171875,
+        "pair_raw_csv_bytes": 318877664,
+        "pair_raw_csv_mib": 304.1054382324219,
+        "pair_xz_bytes": 24287732,
+        "pair_xz_mib": 23.162586212158203,
+        "ratio_vs_pair_raw": 4777.408183139317,
+        "ratio_vs_pair_xz": 363.87750760333796
+      },
+      {
+        "left": "2025-12-02",
+        "right": "2025-12-03",
+        "width": 128,
+        "family": "ipv6",
+        "wire_bytes": 109746,
+        "wire_kib": 107.173828125,
+        "pair_raw_csv_bytes": 318877664,
+        "pair_raw_csv_mib": 304.1054382324219,
+        "pair_xz_bytes": 24287732,
+        "pair_xz_mib": 23.162586212158203,
+        "ratio_vs_pair_raw": 2905.5971424926647,
+        "ratio_vs_pair_xz": 221.30858527873454
+      },
+      {
+        "left": "2026-03-03",
+        "right": "2026-03-04",
+        "width": 32,
+        "family": "ipv4",
+        "wire_bytes": 48837,
+        "wire_kib": 47.6923828125,
+        "pair_raw_csv_bytes": 330762447,
+        "pair_raw_csv_mib": 315.4396505355835,
+        "pair_xz_bytes": 25069324,
+        "pair_xz_mib": 23.907970428466797,
+        "ratio_vs_pair_raw": 6772.783893359543,
+        "ratio_vs_pair_xz": 513.3264533038475
+      },
+      {
+        "left": "2026-03-03",
+        "right": "2026-03-04",
+        "width": 128,
+        "family": "ipv6",
+        "wire_bytes": 145173,
+        "wire_kib": 141.7705078125,
+        "pair_raw_csv_bytes": 330762447,
+        "pair_raw_csv_mib": 315.4396505355835,
+        "pair_xz_bytes": 25069324,
+        "pair_xz_mib": 23.907970428466797,
+        "ratio_vs_pair_raw": 2278.4019549089708,
+        "ratio_vs_pair_xz": 172.68585756304546
+      },
+      {
+        "left": "2026-04-07",
+        "right": "2026-04-08",
+        "width": 32,
+        "family": "ipv4",
+        "wire_bytes": 62858,
+        "wire_kib": 61.384765625,
+        "pair_raw_csv_bytes": 340409368,
+        "pair_raw_csv_mib": 324.6396713256836,
+        "pair_xz_bytes": 25563580,
+        "pair_xz_mib": 24.379329681396484,
+        "ratio_vs_pair_raw": 5415.52973368545,
+        "ratio_vs_pair_xz": 406.68777243946676
+      },
+      {
+        "left": "2026-04-07",
+        "right": "2026-04-08",
+        "width": 128,
+        "family": "ipv6",
+        "wire_bytes": 162559,
+        "wire_kib": 158.7490234375,
+        "pair_raw_csv_bytes": 340409368,
+        "pair_raw_csv_mib": 324.6396713256836,
+        "pair_xz_bytes": 25563580,
+        "pair_xz_mib": 24.379329681396484,
+        "ratio_vs_pair_raw": 2094.066572752047,
+        "ratio_vs_pair_xz": 157.25724198598664
+      },
+      {
+        "left": "2026-06-02",
+        "right": "2026-06-03",
+        "width": 32,
+        "family": "ipv4",
+        "wire_bytes": 116564,
+        "wire_kib": 113.83203125,
+        "pair_raw_csv_bytes": 371489688,
+        "pair_raw_csv_mib": 354.2801742553711,
+        "pair_xz_bytes": 26781600,
+        "pair_xz_mib": 25.540924072265625,
+        "ratio_vs_pair_raw": 3187.001887375176,
+        "ratio_vs_pair_xz": 229.75875913661164
+      },
+      {
+        "left": "2026-06-02",
+        "right": "2026-06-03",
+        "width": 128,
+        "family": "ipv6",
+        "wire_bytes": 132024,
+        "wire_kib": 128.9296875,
+        "pair_raw_csv_bytes": 371489688,
+        "pair_raw_csv_mib": 354.2801742553711,
+        "pair_xz_bytes": 26781600,
+        "pair_xz_mib": 25.540924072265625,
+        "ratio_vs_pair_raw": 2813.8042174150155,
+        "ratio_vs_pair_xz": 202.85402654062898
+      },
+      {
+        "left": "2026-09-01",
+        "right": "2026-09-02",
+        "width": 32,
+        "family": "ipv4",
+        "wire_bytes": 70839,
+        "wire_kib": 69.1787109375,
+        "pair_raw_csv_bytes": 395808695,
+        "pair_raw_csv_mib": 377.4725866317749,
+        "pair_xz_bytes": 28218684,
+        "pair_xz_mib": 26.911434173583984,
+        "ratio_vs_pair_raw": 5587.440463586442,
+        "ratio_vs_pair_xz": 398.3495532122136
+      },
+      {
+        "left": "2026-09-01",
+        "right": "2026-09-02",
+        "width": 128,
+        "family": "ipv6",
+        "wire_bytes": 140262,
+        "wire_kib": 136.974609375,
+        "pair_raw_csv_bytes": 395808695,
+        "pair_raw_csv_mib": 377.4725866317749,
+        "pair_xz_bytes": 28218684,
+        "pair_xz_mib": 26.911434173583984,
+        "ratio_vs_pair_raw": 2821.92393520697,
+        "ratio_vs_pair_xz": 201.1855242332207
+      }
+    ],
+    "ipv4": {
+      "count": 8,
+      "wire_kib_median": 67.1806640625,
+      "wire_kib_min": 35.931640625,
+      "wire_kib_max": 179.1005859375,
+      "pair_raw_mib_median": 309.7725443840027,
+      "pair_xz_mib_median": 23.657169342041016,
+      "compression_vs_pair_raw_median": 5096.4689584123835,
+      "compression_vs_pair_xz_median": 381.1135304077758
+    },
+    "ipv6": {
+      "count": 8,
+      "wire_kib_median": 150.259765625,
+      "wire_kib_min": 107.173828125,
+      "wire_kib_max": 382.83984375,
+      "pair_raw_mib_median": 309.7725443840027,
+      "pair_xz_mib_median": 23.657169342041016,
+      "compression_vs_pair_raw_median": 2186.234263830509,
+      "compression_vs_pair_xz_median": 164.97154977451606
+    },
+    "combined_ipv4_ipv6": {
+      "wire_kib_median": 231.44775390625,
+      "wire_kib_min": 172.3564453125,
+      "wire_kib_max": 434.0400390625,
+      "ratio_vs_pair_raw_median": 1502.26543257991,
+      "ratio_vs_pair_raw_min": 713.0263974167839,
+      "ratio_vs_pair_raw_max": 1874.97309344816
+    }
+  },
+  "complete": true
+}

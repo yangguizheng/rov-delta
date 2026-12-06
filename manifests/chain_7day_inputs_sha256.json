@@ -1,0 +1,212 @@
+{
+  "data/chain/2026-09-01-afrinic.csv.xz": {
+    "sha256": "1e0341818d575d7f1b3f53a4a9172bcd87738269b69e842031aaa333df2b3eec",
+    "sidecar_verified": false,
+    "size_bytes": 359076,
+    "url": "https://ftp.ripe.net/rpki/afrinic.tal/2026/09/01/roas.csv.xz"
+  },
+  "data/chain/2026-09-01-apnic.csv.xz": {
+    "sha256": "8e18a691ba9c33af95ce160258e280aa07dfa7fa758e25ab3a2ed130fd294400",
+    "sidecar_verified": false,
+    "size_bytes": 2243576,
+    "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/09/01/roas.csv.xz"
+  },
+  "data/chain/2026-09-01-arin.csv.xz": {
+    "sha256": "7fefe5fbea742c19fd1f53db46c8b063e8b31395228947f00b726c34322ea996",
+    "sidecar_verified": false,
+    "size_bytes": 6182112,
+    "url": "https://ftp.ripe.net/rpki/arin.tal/2026/09/01/roas.csv.xz"
+  },
+  "data/chain/2026-09-01-lacnic.csv.xz": {
+    "sha256": "0bae1fb8f6d9d7164b94fad45b2aabfbff118513f393ebc4b6f5de54b8cc2067",
+    "sidecar_verified": false,
+    "size_bytes": 779488,
+    "url": "https://ftp.ripe.net/rpki/lacnic.tal/2026/09/01/roas.csv.xz"
+  },
+  "data/chain/2026-09-01-ripencc.csv.xz": {
+    "sha256": "4abf889127ea9968768cca5d1d4b6ca5e69a330ba0286c182d876f9caff00fdf",
+    "sidecar_verified": false,
+    "size_bytes": 4539704,
+    "url": "https://ftp.ripe.net/rpki/ripencc.tal/2026/09/01/roas.csv.xz"
+  },
+  "data/chain/2026-09-02-afrinic.csv.xz": {
+    "sha256": "791400a42f3d1768b65fe40407e4c01d4ed2e62ed564c5714022dbbb846907cb",
+    "sidecar_verified": false,
+    "size_bytes": 359624,
+    "url": "https://ftp.ripe.net/rpki/afrinic.tal/2026/09/02/roas.csv.xz"
+  },
+  "data/chain/2026-09-02-apnic.csv.xz": {
+    "sha256": "5ccaf189fe75557271e042a0837e56f3434b2501bcf114b749daa68425e1a10e",
+    "sidecar_verified": false,
+    "size_bytes": 2240836,
+    "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/09/02/roas.csv.xz"
+  },
+  "data/chain/2026-09-02-arin.csv.xz": {
+    "sha256": "f38614263df652ece4c128d747a728c47766348a9f8fe8cfa98df0ce4490924b",
+    "sidecar_verified": false,
+    "size_bytes": 6189848,
+    "url": "https://ftp.ripe.net/rpki/arin.tal/2026/09/02/roas.csv.xz"
+  },
+  "data/chain/2026-09-02-lacnic.csv.xz": {
+    "sha256": "83f37bc1d09340c498b4785162f89959ad36bcbb4dc71d071434d894d79872b3",
+    "sidecar_verified": false,
+    "size_bytes": 781604,
+    "url": "https://ftp.ripe.net/rpki/lacnic.tal/2026/09/02/roas.csv.xz"
+  },
+  "data/chain/2026-09-02-ripencc.csv.xz": {
+    "sha256": "00d18cf59171b0cfb2162f731671fa933bc38db9bce73406fc26ef12482b7f4b",
+    "sidecar_verified": false,
+    "size_bytes": 4542816,
+    "url": "https://ftp.ripe.net/rpki/ripencc.tal/2026/09/02/roas.csv.xz"
+  },
+  "data/chain/2026-09-03-afrinic.csv.xz": {
+    "sha256": "e6aaf459946ed9c4eccd1416df5d8ca5d99f9d8fa17bfe41a9b32d18986588b4",
+    "sidecar_verified": true,
+    "size_bytes": 361996,
+    "url": "https://ftp.ripe.net/rpki/afrinic.tal/2026/09/03/roas.csv.xz"
+  },
+  "data/chain/2026-09-03-apnic.csv.xz": {
+    "sha256": "1bda808084e4db5f00f194a2679fa113f3e4adb4b184e40ae02fd0994ebd4318",
+    "sidecar_verified": true,
+    "size_bytes": 2246768,
+    "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/09/03/roas.csv.xz"
+  },
+  "data/chain/2026-09-03-arin.csv.xz": {
+    "sha256": "29027248c1ff3b5cf9e5929539f0835f0e8766116d4d888ef20c28959a5b797b",
+    "sidecar_verified": true,
+    "size_bytes": 6196712,
+    "url": "https://ftp.ripe.net/rpki/arin.tal/2026/09/03/roas.csv.xz"
+  },
+  "data/chain/2026-09-03-lacnic.csv.xz": {
+    "sha256": "446741287dcdd532f8d8e3ebe65a9fdd55c9a6019adadc6ce51dad70e15850e7",
+    "sidecar_verified": true,
+    "size_bytes": 785204,
+    "url": "https://ftp.ripe.net/rpki/lacnic.tal/2026/09/03/roas.csv.xz"
+  },
+  "data/chain/2026-09-03-ripencc.csv.xz": {
+    "sha256": "f7387c8ef336baa5e1c423ae8b4502c1292bdd0e01cc691959c40c6229f12617",
+    "sidecar_verified": true,
+    "size_bytes": 4547932,
+    "url": "https://ftp.ripe.net/rpki/ripencc.tal/2026/09/03/roas.csv.xz"
+  },
+  "data/chain/2026-09-04-afrinic.csv.xz": {
+    "sha256": "11c8f4c36ee8b0a07041c994ff5654bd603899aec5f0488275adf528606e485f",
+    "sidecar_verified": true,
+    "size_bytes": 361916,
+    "url": "https://ftp.ripe.net/rpki/afrinic.tal/2026/09/04/roas.csv.xz"
+  },
+  "data/chain/2026-09-04-apnic.csv.xz": {
+    "sha256": "bafefaefbbe3322fa9c3fc113628d2ea01101f76c6aad1d5b5d7b962400e69ae",
+    "sidecar_verified": true,
+    "size_bytes": 2249712,
+    "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/09/04/roas.csv.xz"
+  },
+  "data/chain/2026-09-04-arin.csv.xz": {
+    "sha256": "1b6fda8195f37f2dd60adce6d665ddbff3c61c148616943c816852453532dc2b",
+    "sidecar_verified": true,
+    "size_bytes": 6185208,
+    "url": "https://ftp.ripe.net/rpki/arin.tal/2026/09/04/roas.csv.xz"
+  },
+  "data/chain/2026-09-04-lacnic.csv.xz": {
+    "sha256": "42ecda91236687d82f918b6d87cbd0dde41bd1081cb9a277e630247d328a9261",
+    "sidecar_verified": true,
+    "size_bytes": 785272,
+    "url": "https://ftp.ripe.net/rpki/lacnic.tal/2026/09/04/roas.csv.xz"
+  },
+  "data/chain/2026-09-04-ripencc.csv.xz": {
+    "sha256": "1cdabfcbdfec0b5f089f8ddeb792cb8de8179b001e10dcbeb450acac9954d4fa",
+    "sidecar_verified": true,
+    "size_bytes": 4550592,
+    "url": "https://ftp.ripe.net/rpki/ripencc.tal/2026/09/04/roas.csv.xz"
+  },
+  "data/chain/2026-09-05-afrinic.csv.xz": {
+    "sha256": "d754dcaef94043ac6e5158ba0ebece7dc232b6ab078bbc85239257cd742b3733",
+    "sidecar_verified": true,
+    "size_bytes": 362896,
+    "url": "https://ftp.ripe.net/rpki/afrinic.tal/2026/09/05/roas.csv.xz"
+  },
+  "data/chain/2026-09-05-apnic.csv.xz": {
+    "sha256": "594c68e9089bc9cffd03d205caeb516f9cf44e5a3b425a6ccd84a4f3a34106d8",
+    "sidecar_verified": true,
+    "size_bytes": 2249372,
+    "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/09/05/roas.csv.xz"
+  },
+  "data/chain/2026-09-05-arin.csv.xz": {
+    "sha256": "eb90bf03d475ec3d267c5a9c3fc022d64643120e52556c598e73e32fdf25bda5",
+    "sidecar_verified": true,
+    "size_bytes": 6189960,
+    "url": "https://ftp.ripe.net/rpki/arin.tal/2026/09/05/roas.csv.xz"
+  },
+  "data/chain/2026-09-05-lacnic.csv.xz": {
+    "sha256": "998b38e30774c89317523c4586cc62ff700072bb88475eefbe794162438849ec",
+    "sidecar_verified": true,
+    "size_bytes": 786308,
+    "url": "https://ftp.ripe.net/rpki/lacnic.tal/2026/09/05/roas.csv.xz"
+  },
+  "data/chain/2026-09-05-ripencc.csv.xz": {
+    "sha256": "89a54df84b61e67a48ad989d687bcb83a0ff69917d174fe78599db0b7b1d3175",
+    "sidecar_verified": true,
+    "size_bytes": 4554096,
+    "url": "https://ftp.ripe.net/rpki/ripencc.tal/2026/09/05/roas.csv.xz"
+  },
+  "data/chain/2026-09-06-afrinic.csv.xz": {
+    "sha256": "ad83c8fed95c2a558d89b7a9e826f42d59f3a8ba76ca07e3593312310dbbce98",
+    "sidecar_verified": true,
+    "size_bytes": 362984,
+    "url": "https://ftp.ripe.net/rpki/afrinic.tal/2026/09/06/roas.csv.xz"
+  },
+  "data/chain/2026-09-06-apnic.csv.xz": {
+    "sha256": "7e72e750233c3814b7e7dcf466e852e9252abae7d6fa17d3d08599fa646973d5",
+    "sidecar_verified": true,
+    "size_bytes": 2250732,
+    "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/09/06/roas.csv.xz"
+  },
+  "data/chain/2026-09-06-arin.csv.xz": {
+    "sha256": "05b1c67e80b7df7d8c7f8b9c8f1cfec1f214bc1250db8d0e54f5e415f9192b88",
+    "sidecar_verified": true,
+    "size_bytes": 6191176,
+    "url": "https://ftp.ripe.net/rpki/arin.tal/2026/09/06/roas.csv.xz"
+  },
+  "data/chain/2026-09-06-lacnic.csv.xz": {
+    "sha256": "e6fb0b11e69ab37a2e6c0a5f52d863083a09b83ebd45c5b24e8e711f6b51e18f",
+    "sidecar_verified": true,
+    "size_bytes": 786308,
+    "url": "https://ftp.ripe.net/rpki/lacnic.tal/2026/09/06/roas.csv.xz"
+  },
+  "data/chain/2026-09-06-ripencc.csv.xz": {
+    "sha256": "d3500f62a1265cd77b851841275c309116eb6c050527ad6ea65ff58cfd4773ce",
+    "sidecar_verified": true,
+    "size_bytes": 4554080,
+    "url": "https://ftp.ripe.net/rpki/ripencc.tal/2026/09/06/roas.csv.xz"
+  },
+  "data/chain/2026-09-07-afrinic.csv.xz": {
+    "sha256": "64e93d0ec73e2e4124a2d07c7f0357e2c282d6f6bbd75be3dd9df2ed38f4972d",
+    "sidecar_verified": true,
+    "size_bytes": 363016,
+    "url": "https://ftp.ripe.net/rpki/afrinic.tal/2026/09/07/roas.csv.xz"
+  },
+  "data/chain/2026-09-07-apnic.csv.xz": {
+    "sha256": "0364280f9eff7951ace0a0a47c98b1c5adf5b385b69dc97241ea94122e7bb702",
+    "sidecar_verified": true,
+    "size_bytes": 2250124,
+    "url": "https://ftp.ripe.net/rpki/apnic.tal/2026/09/07/roas.csv.xz"
+  },
+  "data/chain/2026-09-07-arin.csv.xz": {
+    "sha256": "27c5609d81d4814baadd36bd0a9a4e98dbc9ad5c363b23f41f2d5b78283235ba",
+    "sidecar_verified": true,
+    "size_bytes": 6191412,
+    "url": "https://ftp.ripe.net/rpki/arin.tal/2026/09/07/roas.csv.xz"
+  },
+  "data/chain/2026-09-07-lacnic.csv.xz": {
+    "sha256": "0a2e2d4042eaba8a9561a726292e8707fa049b727a67f1ba5db14d3a3b868c73",
+    "sidecar_verified": true,
+    "size_bytes": 785936,
+    "url": "https://ftp.ripe.net/rpki/lacnic.tal/2026/09/07/roas.csv.xz"
+  },
+  "data/chain/2026-09-07-ripencc.csv.xz": {
+    "sha256": "e9a06b939e1acfe43ec647713f3e04000279fe29f684502206da9b4109ea29ce",
+    "sidecar_verified": true,
+    "size_bytes": 4554012,
+    "url": "https://ftp.ripe.net/rpki/ripencc.tal/2026/09/07/roas.csv.xz"
+  }
+}

@@ -1,0 +1,4 @@
+# Core library, verification, and benchmarks: Python >= 3.11 standard library only.
+# Optional figure-generation dependencies (install separately when needed):
+# matplotlib
+# numpy

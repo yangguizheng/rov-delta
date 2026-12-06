@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite this software when using ROV-Delta."
+type: software
+title: "ROV-Delta: Exact, Verifiable, and Composable Semantic Differential Auditing for RPKI Route Origin Validation Policy Management"
+authors:
+  - family-names: Tan
+    given-names: Kejiu
+    affiliation: Hechi University
+  - family-names: Yang
+    given-names: Guizheng
+    affiliation: Hechi University
+  - family-names: Luo
+    given-names: Chengdong
+    affiliation: Hechi University
+  - family-names: Wang
+    given-names: Caixia
+    affiliation: Hechi University
+  - family-names: Zhou
+    given-names: Jingsong
+    affiliation: Hechi University
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+keywords:
+  - RPKI
+  - route origin validation
+  - semantic differential auditing
+  - SLURM
+  - reproducibility
+abstract: "Exact complete-domain RPKI policy witnesses, content-addressed verification, composition, and archived observation-panel audits."

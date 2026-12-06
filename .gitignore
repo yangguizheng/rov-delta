@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+
+# C and native build outputs
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.dSYM/
+rtrlib_rov_cli
+
+# Operating systems and editors
+.DS_Store
+._*
+.Trashes/
+.Spotlight-V100/
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Acquired datasets and generated outputs
+data/
+output/
+*.part

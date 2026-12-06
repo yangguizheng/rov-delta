@@ -1,0 +1,341 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "executable": "python3",
+    "platform": "Linux-x86_64",
+    "machine": "x86_64",
+    "cpu_count": 24,
+    "cpu_model": "AMD Ryzen Threadripper PRO 7945WX 12-Cores"
+  },
+  "rtrlib_build": {
+    "command": [
+      "gcc",
+      "-O3",
+      "-std=gnu11",
+      "-pthread",
+      "-I",
+      "external/rtrlib",
+      "external/rtrlib_rov_cli.c",
+      "external/rtrlib/rtrlib/pfx/trie/trie.c",
+      "external/rtrlib/rtrlib/pfx/trie/trie-pfx.c",
+      "external/rtrlib/rtrlib/lib/ip.c",
+      "external/rtrlib/rtrlib/lib/ipv4.c",
+      "external/rtrlib/rtrlib/lib/ipv6.c",
+      "external/rtrlib/rtrlib/lib/alloc_utils.c",
+      "external/rtrlib/rtrlib/lib/utils.c",
+      "external/rtrlib/rtrlib/lib/convert_byte_order.c",
+      "external/rtrlib/rtrlib/lib/log.c",
+      "-o",
+      "output/crossval/rtrlib_rov_cli_linux"
+    ],
+    "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "binary": "output/crossval/rtrlib_rov_cli"
+  },
+  "rtrlib_panels": {
+    "unit_tests_passed": true,
+    "total_queries": 2693563,
+    "cases": [
+      {
+        "left": "2025-09-02",
+        "right": "2025-09-03",
+        "width": 32,
+        "queries": 1055343,
+        "changed": 8922,
+        "state_mismatches": 0,
+        "changed_index_mismatches": 0,
+        "state_stream_sha256": "1ec63b19272032efc2d1695ed70d1046717ae2969214a694ae216f73876f2133",
+        "witness_sha256": "da42c2e8fa975577bf37fe36d1404c336b185ffd814c3946ac77ff59f6d75aab",
+        "rtrlib": {
+          "queries": 1055343,
+          "old_vrps": 589855,
+          "new_vrps": 585679,
+          "old_build_ms": 202.0472968,
+          "new_build_ms": 204.078894109,
+          "build_ms": 406.126190908,
+          "peak_rss_mib": 413.273,
+          "warmup_ms": 948.915556073,
+          "query_ms": [
+            950.387351681,
+            946.84694102,
+            947.441961151,
+            949.339469895,
+            944.872790016,
+            946.934393141,
+            948.241383303
+          ],
+          "changed": 8922,
+          "transitions": {
+            "VI": 28,
+            "VN": 8439,
+            "IV": 135,
+            "IN": 13,
+            "NV": 304,
+            "NI": 3
+          },
+          "query_summary_ms": {
+            "n": 7,
+            "median": 947.441961151,
+            "q1": 946.8906670805,
+            "q3": 948.790426599,
+            "iqr": 1.8997595185001046,
+            "min": 944.872790016,
+            "max": 950.387351681
+          },
+          "single_total_ms": 1356.513542589,
+          "seven_total_ms": 7040.190481115001,
+          "seven_amortized_ms": 1005.741497302143
+        },
+        "rov_delta": {
+          "build_ms": 1723.852802067995,
+          "query_ms": [
+            933.1093830987811,
+            939.3672281876206,
+            937.3288447968662,
+            931.3151682727039,
+            933.1109160557389,
+            931.3942599110305,
+            937.9491880536079
+          ],
+          "query_summary_ms": {
+            "n": 7,
+            "median": 933.1109160557389,
+            "q1": 932.2518215049058,
+            "q3": 937.6390164252371,
+            "iqr": 5.38719492033124,
+            "min": 931.3151682727039,
+            "max": 939.3672281876206
+          },
+          "single_total_ms": 2656.962185166776,
+          "seven_total_ms": 8267.427790444344,
+          "seven_amortized_ms": 1181.0611129206206
+        }
+      },
+      {
+        "left": "2025-09-02",
+        "right": "2025-09-03",
+        "width": 128,
+        "queries": 242618,
+        "changed": 1266,
+        "state_mismatches": 0,
+        "changed_index_mismatches": 0,
+        "state_stream_sha256": "11b3e63082ca809a57977ae71a6d6cba05396975af2a739025a3cbaa39af2bd2",
+        "witness_sha256": "bd638ce864dc048b3c7fb71984d01fef6a61022dd125ee9dbe19a14993a3e1e6",
+        "rtrlib": {
+          "queries": 242618,
+          "old_vrps": 146508,
+          "new_vrps": 146346,
+          "old_build_ms": 95.200479031,
+          "new_build_ms": 95.552373212,
+          "build_ms": 190.752852242,
+          "peak_rss_mib": 625.664,
+          "warmup_ms": 531.429467257,
+          "query_ms": [
+            532.347309869,
+            532.224399969,
+            529.887293,
+            531.280381139,
+            530.289018061,
+            528.345915955,
+            523.473009001
+          ],
+          "changed": 1266,
+          "transitions": {
+            "VI": 3,
+            "VN": 1150,
+            "IV": 12,
+            "IN": 0,
+            "NV": 100,
+            "NI": 1
+          },
+          "query_summary_ms": {
+            "n": 7,
+            "median": 530.289018061,
+            "q1": 529.1166044775,
+            "q3": 531.752390554,
+            "iqr": 2.6357860765000396,
+            "min": 523.473009001,
+            "max": 532.347309869
+          },
+          "single_total_ms": 723.100162111,
+          "seven_total_ms": 3898.600179236,
+          "seven_amortized_ms": 556.942882748
+        },
+        "rov_delta": {
+          "build_ms": 358.3550197072327,
+          "query_ms": [
+            215.88974306359887,
+            213.45484536141157,
+            213.9492528513074,
+            214.73673824220896,
+            212.7566570416093,
+            213.3700312115252,
+            216.00509760901332
+          ],
+          "query_summary_ms": {
+            "n": 7,
+            "median": 213.9492528513074,
+            "q1": 213.4124382864684,
+            "q3": 215.31324065290391,
+            "iqr": 1.9008023664355278,
+            "min": 212.7566570416093,
+            "max": 216.00509760901332
+          },
+          "single_total_ms": 574.2447627708316,
+          "seven_total_ms": 1858.5173850879073,
+          "seven_amortized_ms": 265.50248358398676
+        }
+      },
+      {
+        "left": "2026-09-01",
+        "right": "2026-09-02",
+        "width": 32,
+        "queries": 1128448,
+        "changed": 1605,
+        "state_mismatches": 0,
+        "changed_index_mismatches": 0,
+        "state_stream_sha256": "b1097a8213041fae44ea021ab6a6f6eab81773c1a6d543690d1e4b8f05829e49",
+        "witness_sha256": "62261b2402501cbc9de4242aa60d5160e99fa710ce4562cbbddaf1698807adbe",
+        "rtrlib": {
+          "queries": 1128448,
+          "old_vrps": 764563,
+          "new_vrps": 765561,
+          "old_build_ms": 271.381725091,
+          "new_build_ms": 266.270056367,
+          "build_ms": 537.651781458,
+          "peak_rss_mib": 625.664,
+          "warmup_ms": 1069.216110744,
+          "query_ms": [
+            1068.016367964,
+            1066.724325996,
+            1066.59046188,
+            1066.279063001,
+            1063.656058162,
+            1068.490648177,
+            1067.394680344
+          ],
+          "changed": 1605,
+          "transitions": {
+            "VI": 20,
+            "VN": 178,
+            "IV": 754,
+            "IN": 7,
+            "NV": 636,
+            "NI": 10
+          },
+          "query_summary_ms": {
+            "n": 7,
+            "median": 1066.724325996,
+            "q1": 1066.4347624405,
+            "q3": 1067.7055241540002,
+            "iqr": 1.2707617135001783,
+            "min": 1063.656058162,
+            "max": 1068.490648177
+          },
+          "single_total_ms": 1605.668149422,
+          "seven_total_ms": 8004.803386982,
+          "seven_amortized_ms": 1143.5433409974287
+        },
+        "rov_delta": {
+          "build_ms": 2462.834700010717,
+          "query_ms": [
+            986.3455998711288,
+            996.9285978004336,
+            988.2837040349841,
+            987.3278010636568,
+            983.122895937413,
+            991.9379693455994,
+            991.5645848959684
+          ],
+          "query_summary_ms": {
+            "n": 7,
+            "median": 988.2837040349841,
+            "q1": 986.8367004673928,
+            "q3": 991.7512771207839,
+            "iqr": 4.914576653391123,
+            "min": 983.122895937413,
+            "max": 996.9285978004336
+          },
+          "single_total_ms": 3449.1802998818457,
+          "seven_total_ms": 9388.345852959901,
+          "seven_amortized_ms": 1341.1922647085573
+        }
+      },
+      {
+        "left": "2026-09-01",
+        "right": "2026-09-02",
+        "width": 128,
+        "queries": 267154,
+        "changed": 502,
+        "state_mismatches": 0,
+        "changed_index_mismatches": 0,
+        "state_stream_sha256": "902015475c2a67445c75c419e74f303a313e03cb9a20f11fe6209d5e2d7edcfe",
+        "witness_sha256": "08680fcec851935cc31c8c8291663b8055d4bd9659417ab05cb6ef53e1a0cef5",
+        "rtrlib": {
+          "queries": 267154,
+          "old_vrps": 232349,
+          "new_vrps": 232720,
+          "old_build_ms": 148.836378008,
+          "new_build_ms": 154.102930799,
+          "build_ms": 302.939308807,
+          "peak_rss_mib": 744.172,
+          "warmup_ms": 665.829428937,
+          "query_ms": [
+            663.369315676,
+            661.941100843,
+            665.400075261,
+            659.423419274,
+            664.457007311,
+            661.989555694,
+            662.825095933
+          ],
+          "changed": 502,
+          "transitions": {
+            "VI": 0,
+            "VN": 59,
+            "IV": 201,
+            "IN": 6,
+            "NV": 236,
+            "NI": 0
+          },
+          "query_summary_ms": {
+            "n": 7,
+            "median": 662.825095933,
+            "q1": 661.9653282685,
+            "q3": 663.9131614935,
+            "iqr": 1.947833224999954,
+            "min": 659.423419274,
+            "max": 665.400075261
+          },
+          "single_total_ms": 966.308624483,
+          "seven_total_ms": 4942.344878799,
+          "seven_amortized_ms": 706.0492683998572
+        },
+        "rov_delta": {
+          "build_ms": 641.5040208958089,
+          "query_ms": [
+            233.87337429448962,
+            233.4418511018157,
+            235.00528186559677,
+            232.98206832259893,
+            236.26340087503195,
+            236.86707112938166,
+            236.3999541848898
+          ],
+          "query_summary_ms": {
+            "n": 7,
+            "median": 235.00528186559677,
+            "q1": 233.65761269815266,
+            "q3": 236.33167752996087,
+            "iqr": 2.6740648318082094,
+            "min": 232.98206832259893,
+            "max": 236.86707112938166
+          },
+          "single_total_ms": 875.3773951902986,
+          "seven_total_ms": 2286.3370226696134,
+          "seven_amortized_ms": 326.61957466708765
+        }
+      }
+    ]
+  },
+  "complete": true
+}
