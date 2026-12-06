@@ -20,6 +20,9 @@ authors:
     affiliation: Hechi University
 version: 1.0.0
 date-released: 2026-12-06
+doi: 10.5281/zenodo.24890316
+repository-code: "https://github.com/yangguizheng/rov-delta"
+url: "https://doi.org/10.5281/zenodo.24890316"
 license: MIT
 keywords:
   - RPKI

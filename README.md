@@ -1,5 +1,7 @@
 # ROV-Delta
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24890316.svg)](https://doi.org/10.5281/zenodo.24890316)
+
 **Exact, Verifiable, and Composable Semantic Differential Auditing for RPKI Route Origin Validation Policy Management**
 
 ## Overview
@@ -96,4 +98,4 @@ Archived measurements are in `results/`: macOS/Linux complete-witness benchmarks
 
 Use `CITATION.cff` for machine-readable metadata:
 
-> Kejiu Tan, Guizheng Yang, Chengdong Luo, Caixia Wang, and Jingsong Zhou. 2026. ROV-Delta: Exact, Verifiable, and Composable Semantic Differential Auditing for RPKI Route Origin Validation Policy Management. Software, version 1.0.0. Hechi University.
+> Kejiu Tan, Guizheng Yang, Chengdong Luo, Caixia Wang, and Jingsong Zhou. 2026. ROV-Delta: Exact, Verifiable, and Composable Semantic Differential Auditing for RPKI Route Origin Validation Policy Management. Software, version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24890316
